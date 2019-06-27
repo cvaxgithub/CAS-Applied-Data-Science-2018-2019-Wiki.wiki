@@ -1,0 +1,1 @@
+**Short description from study plan:** Professional or data science course experiences are consolidated in moderated peer discussion groups, a peer data science consulting and a number of elective courses on various data science tools and methods. 4 ECTS.
