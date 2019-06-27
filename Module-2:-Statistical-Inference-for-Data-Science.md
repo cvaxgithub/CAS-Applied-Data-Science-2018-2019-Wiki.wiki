@@ -1,0 +1,1 @@
+**Short description from study plan:** Recall or become familiar with typical statistical concepts for describing and analysing data. 2 ECTS.
