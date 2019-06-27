@@ -1,0 +1,1 @@
+**Short description from study plan:** Learn about standard analysis techniques and how to apply state of the art machine learning. 2 ECTS.
