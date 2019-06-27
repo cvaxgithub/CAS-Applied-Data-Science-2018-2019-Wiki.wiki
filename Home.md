@@ -3,7 +3,7 @@ The **CAS Applied Data Science** is a further education course offered by the [M
 
 The CAS comprises 12 ECTS points. More information may be found in the [Study Plan](https://github.com/cvaxgithub/CAS-Applied-Data-Science-2018-2019/blob/master/General_Information/CAS-ADS-Study-Plan.pdf) and the [Regulations](https://github.com/cvaxgithub/CAS-Applied-Data-Science-2018-2019/blob/master/General_Information/CAS-ADS-Regulations.pdf).
 
-I attended and completed the CAS from August 2018 to June 2019.
+I attended and completed the CAS from August 2018 to June 2019.  
 *Note: Insert diploma document as image later.*
 
 The CAS is divided in five modules:
@@ -15,6 +15,6 @@ The CAS is divided in five modules:
 
 This repository, too, is divided in folders for these modules, complemented by a general information folder.
 
-The folders for modules 1 to 4 have subfolders for the **course materials**, the **exercises** and -- for modules 1 to 3 -- my personal or team **projects**.
+The folders for modules 1 to 4 have subfolders for the **course materials**, the **exercises** and – for modules 1 to 3 – my personal or team **projects**.
 
 The folder for module 5 has its own structure with subfolders for each of the **five electives** I attended and for the **peer review** and **peer consultancy** sessions.
