@@ -1,0 +1,1 @@
+**Short description from study plan:** Reflect upon and apply best practices for data and code management, resource usage and more (quality assurance, open science, open access, FAIR principles). 2 ECTS.
