@@ -15,6 +15,6 @@ The CAS is divided in five modules:
 
 This repository, too, is divided in folders for these modules, complemented by a general information folder.
 
-The folders for modules 1 to 4 have subfolders for the **course materials**, the **exercises** and – for modules 1 to 3 – my personal or team **projects**.
+The folders for modules 1 to 4 have subfolders for the **course materials**, the **exercises** and – for modules 1 to 3 – my personal or team **projects**. The course materials and the exercises may be joined in one folder.
 
 The folder for module 5 has its own structure with subfolders for each of the **five electives** I attended and for the **peer review** and **peer consultancy** sessions.
