@@ -1,7 +1,7 @@
 # General Information
 The **CAS Applied Data Science** is a further education course offered by the [Mathematical Institute of the University of Bern](https://www.math.unibe.ch "Website of the Mathematical Institute of the University of Bern").
 
-The CAS comprises 12 ECTS points. More information may be found in the [Study Plan](Link) and the [Regulations](Link).
+The CAS comprises 12 ECTS points. More information may be found in the [Study Plan](https://github.com/cvaxgithub/CAS-Applied-Data-Science-2018-2019/blob/master/General_Information/CAS-ADS-Study-Plan.pdf) and the [Regulations](https://github.com/cvaxgithub/CAS-Applied-Data-Science-2018-2019/blob/master/General_Information/CAS-ADS-Regulations.pdf).
 
 I attended and completed the CAS from August 2018 to June 2019.
 *Note: Insert diploma document as image later.*
