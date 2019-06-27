@@ -7,11 +7,11 @@ I attended and completed the CAS from August 2018 to June 2019.
 *Note: Insert diploma document as image later.*
 
 The CAS is divided in five modules:
-+ Module 1: [Data Acquisition and Management](Link)
-+ Module 2: [Statistical Inference for Data Science](Link)
-+ Module 3: [Data Analysis and Machine Learning](Link)
-+ Module 4: [Ethics and Best Practices](Link)
-+ Module 5: [Consolidation and Electives](Link)
++ Module 1: [Data Acquisition and Management](https://github.com/cvaxgithub/CAS-Applied-Data-Science-2018-2019-Wiki/wiki/Module-1:-Data-Acquisition-and-Management)
++ Module 2: [Statistical Inference for Data Science](https://github.com/cvaxgithub/CAS-Applied-Data-Science-2018-2019-Wiki/wiki/Module-2:-Statistical-Inference-for-Data-Science)
++ Module 3: [Data Analysis and Machine Learning](https://github.com/cvaxgithub/CAS-Applied-Data-Science-2018-2019-Wiki/wiki/Module-3:-Data-Analysis-and-Machine-Learning)
++ Module 4: [Ethics and Best Practices](https://github.com/cvaxgithub/CAS-Applied-Data-Science-2018-2019-Wiki/wiki/Module-4:-Ethics-and-Best-Practices)
++ Module 5: [Consolidation and Electives](https://github.com/cvaxgithub/CAS-Applied-Data-Science-2018-2019-Wiki/wiki/Module-5:-Consolidation-and-Electives)
 
 This repository, too, is divided in folders for these modules, complemented by a general information folder.
 
