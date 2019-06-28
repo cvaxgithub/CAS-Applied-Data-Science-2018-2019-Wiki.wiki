@@ -1,1 +1,18 @@
 **Short description from study plan:** Professional or data science course experiences are consolidated in moderated peer discussion groups, a peer data science consulting and a number of elective courses on various data science tools and methods. 4 ECTS.
+
+In module 5 I attended **five electives** (title and short summary):
++ [Introduction to programming with Python](https://github.com/cvaxgithub/CAS-Applied-Data-Science-2018-2019/tree/master/M5_Consolidation_and_Electives/Introduction_to_programming_with_Python): Programming, Python, syntax, variables, functions, plotting, sequences, loops, file and string processing, exception handling, dictionaries, data structures.
++ [Introduction to Linux for users](https://github.com/cvaxgithub/CAS-Applied-Data-Science-2018-2019/tree/master/M5_Consolidation_and_Electives/Introduction_to_Linux_for_users): Linux overview, remote connection, command line interface (CLI), directory tree and navigation, file handling (create, copy, move, delete), reading and writing files from the CLI, standard input/output, pipelines, jobs and sessions, basic shell scripting, environment customization.
++ [Introduction to Linux for owners](https://github.com/cvaxgithub/CAS-Applied-Data-Science-2018-2019/tree/master/M5_Consolidation_and_Electives/Introduction_to_Linux_for_owners): Linux distributions, administrator commands, filesystem structure and mounts, package management, software installation and configuration, user management, diagnostics/monitoring and basic troubleshooting, basic OS security.
++ [Introduction to GPU programming](https://github.com/cvaxgithub/CAS-Applied-Data-Science-2018-2019/tree/master/M5_Consolidation_and_Electives/Introduction_to_GPU_programming): GPU computing and trends in high-performance computing, GPU hardware architecture, GPU programming, CUDA syntax.
++ [Image processing with Python](https://github.com/cvaxgithub/CAS-Applied-Data-Science-2018-2019/tree/master/M5_Consolidation_and_Electives/Image_processing_with_Python): Image formates and visualisation, application of different types of filters, automatic segmentation approaches, extraction of measurements from images and plotting of these measurements.
+
+The electives are also available outside the CAS offered by [Science IT Support](http://www.scits.unibe.ch/training/training_and_workshops/).
+
+We met twice for a so-called **peer knowledge transfer group**. Each time, each participant contributed a data science question which was then discussed in group. My questions treated the following topics:
++ Peer transfer group 1: [Collecting data from websites using Java script](https://github.com/cvaxgithub/CAS-Applied-Data-Science-2018-2019/blob/master/M5_Consolidation_and_Electives/Peer_Knowledge_Transfer_Group%201/Data%20science%20challenge%20Casimir.pdf)
++ Peer transfer group 2: [Forecasting election final results on the basis of partial results](https://github.com/cvaxgithub/CAS-Applied-Data-Science-2018-2019/blob/master/M5_Consolidation_and_Electives/Peer_Knowledge_Transfer_Group%202/Data%20science%20challenge%20Casimir.pdf)
+
+Finally, in a more extended [**peer consulting**](https://github.com/cvaxgithub/CAS-Applied-Data-Science-2018-2019/blob/master/M5_Consolidation_and_Electives/Peer_consulting/CAS%20M5%20Peer%20Consulting%20Casimir%20von%20Arx.pdf) session, I gave advice to a CAS colleague with a project of his in which he attempts to find success factors for [Kickstarter](https://www.kickstarter.com/) projects.
+
+The assessment for this module consisted in an oral examination.
