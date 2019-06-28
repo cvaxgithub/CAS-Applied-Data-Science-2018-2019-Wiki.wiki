@@ -10,4 +10,4 @@
 + TensorBoard: visualisation of learning processes and computational graphs
 + Deep convolutional networks
 
-For the assessment of this module, I conducted a [machine learning project](Link) together with three colleagues from the CAS. In the project, we attempted to predict a politician's party by his or her face (knowing that this is probably not possible to a small extent).
+For the assessment of this module, I conducted a [machine learning project](https://github.com/cvaxgithub/CAS-Applied-Data-Science-2018-2019/blob/master/M3_Machine_Learning/Project/Google%20Drive/Your%20Face's%20Party.pptx) together with three colleagues from the CAS. In the project, we attempted to predict a politician's party by his or her face (knowing that this is probably not possible to a small extent).
